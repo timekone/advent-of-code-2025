@@ -7,7 +7,6 @@ void main() async {
   int position = 50;
   int hits = 0;
 
-  // Use a Stream to read the file line by line, which is more memory efficient
   Stream<String> lines =
       inputFile.openRead().transform(utf8.decoder).transform(LineSplitter());
 
